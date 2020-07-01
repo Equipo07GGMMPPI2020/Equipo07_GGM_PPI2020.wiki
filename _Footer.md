@@ -23,6 +23,8 @@ NIÑOS CON AUTISMO, tienen como visión aspirar ser reconocida como una platafor
 
 
 # GUÍA PARA ELABORAR EL PRODUCTO PARA CUADRANTE 1
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/196af4845fb2390911a1c8863845bc81-0.jpg?raw=true)
+
 
 
 
