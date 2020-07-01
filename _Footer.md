@@ -19,7 +19,10 @@ NIÑOS CON AUTISMO, tienen como visión aspirar ser reconocida como una platafor
 
 
 # IDENTIFICACIÓN DE LOS INTERESADOS
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/identificacion.jpg?raw=true)
 
+
+# GUÍA PARA ELABORAR EL PRODUCTO PARA CUADRANTE 1
 
 
 
