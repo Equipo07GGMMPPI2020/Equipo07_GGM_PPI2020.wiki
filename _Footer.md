@@ -30,6 +30,7 @@ NIÑOS CON AUTISMO, tienen como visión aspirar ser reconocida como una platafor
 
 
 # TABLA 3:
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Tabla-3.jpg?raw=true)
 
 
 # TABLA 4:
