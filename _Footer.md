@@ -1,5 +1,6 @@
-# Niños con autismo
+# Niños con autismo                                                     
 # Diagrama de espina de pescado
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Pescado.jpg?raw=true)
 
 # Descripción de la situación problema:
 En las últimas décadas el diagnóstico de niños con trastorno del espectro autista ha crecido. Solo en España, las cifras del Ministerio de Sanidad indican que 1 de cada 150 niños padecen este trastorno, y su incidencia va en aumento. Básicamente, se trata de un conjunto de alteraciones que dañan la capacidad para comunicarse del niño, a la vez que reducen su esfera de intereses y actividades y afectan su desarrollo cognitivo y emocional.
@@ -17,7 +18,8 @@ NIÑOS CON AUTISMO, tienen como visión aspirar ser reconocida como una platafor
 -Apoyando en sus distintos ámbitos (educativo, social, familiar) para optimizar el desarrollo integral de las personas con trastorno del espectro del autismo
 
 
-#GUIA PARA ELABORAR EL PRODUCTO PARA CUADRANTE 1
+# IDENTIFICACIÓN DE LOS INTERESADOS
+
 
 
 
