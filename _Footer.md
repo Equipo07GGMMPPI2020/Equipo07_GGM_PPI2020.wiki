@@ -34,6 +34,18 @@ NIÑOS CON AUTISMO, tienen como visión aspirar ser reconocida como una platafor
 
 
 # TABLA 4:
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Tabla-4.jpg?raw=true)
+
+
+# ALCANCE:
+Está página web servirá para que las personas conozcan y entiendan más sobre los niños con autismo.
+
+En esta página se encontrará la explicación necesaria para comprender bien este tema, también vamos a encontrar recomendaciones de juegos para los niños con este tipo de trastornos, daremos información de cómo se pueden tratar a estos niños y también explicaremos como se puede disminuir este trastorno.
+
+
+# OBJETIVO GENERAL:
+Crear una página web donde las personas y los niños con autismo se puedan entretener y sobre todo puedan conocer y comprender el tema de los niños autistas
+
 
 
 
