@@ -48,6 +48,7 @@ Crear una página web donde las personas y los niños con autismo se puedan entr
 
 
 # GUIA PARA ELABORAR EL PRODUCTO PAEA CUADRANTE 1
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/USUARIOS.jpg?raw=true)
 
 
 
