@@ -47,7 +47,7 @@ En esta página se encontrará la explicación necesaria para comprender bien es
 Crear una página web donde las personas y los niños con autismo se puedan entretener y sobre todo puedan conocer y comprender el tema de los niños autistas
 
 
-# GUIA PARA ELABORAR EL PRODUCTO PAEA CUADRANTE 1
+# GUÍA PARA ELABORAR EL PRODUCTO PARA CUADRANTE 1
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/USUARIOS.jpg?raw=true)
 
 
