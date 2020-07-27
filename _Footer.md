@@ -5,17 +5,13 @@
 # Descripción de la situación problema:
 En las últimas décadas el diagnóstico de niños con trastorno del espectro autista ha crecido. Solo en España, las cifras del Ministerio de Sanidad indican que 1 de cada 150 niños padecen este trastorno, y su incidencia va en aumento. Básicamente, se trata de un conjunto de alteraciones que dañan la capacidad para comunicarse del niño, a la vez que reducen su esfera de intereses y actividades y afectan su desarrollo cognitivo y emocional.
 
+# ALCANCE:
+Está página web servirá para que las personas conozcan y entiendan más sobre los niños con autismo.
 
-# VISIÓN:
-NIÑOS CON AUTISMO, tienen como visión aspirar ser reconocida como una plataforma de referencia en el apoyo a las personas con autismo y sus familias, por su trabajo integrador y su compromiso por un proyecto común orientado a la mejora de la calidad de vida de las personas con esta discapacidad 
+En esta página se encontrará la explicación necesaria para comprender bien este tema, también vamos a encontrar recomendaciones de juegos para los niños con este tipo de trastornos, daremos información de cómo se pueden tratar a estos niños y también explicaremos como se puede disminuir este trastorno.
 
--Promoviendo las personas con autismo sobre todo los niños y adolescentes sean ciudadanos de pleno derecho, implicando en ello a la administración pública
-
--Favoreciendo una inclusión real con la sociedad y la orientación de los apoyos hacia entorno naturales y comunitarios 
-
--Manteniendo un equipo de compromiso ético y reconocidos por su labor
-
--Apoyando en sus distintos ámbitos (educativo, social, familiar) para optimizar el desarrollo integral de las personas con trastorno del espectro del autismo
+# OBJETIVO GENERAL:
+Crear una página web donde las personas y los niños con autismo se puedan entretener y sobre todo puedan conocer y comprender el tema de los niños autistas
 
 
 # IDENTIFICACIÓN DE LOS INTERESADOS
@@ -37,17 +33,8 @@ NIÑOS CON AUTISMO, tienen como visión aspirar ser reconocida como una platafor
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Tabla-4.jpg?raw=true)
 
 
-# ALCANCE:
-Está página web servirá para que las personas conozcan y entiendan más sobre los niños con autismo.
 
-En esta página se encontrará la explicación necesaria para comprender bien este tema, también vamos a encontrar recomendaciones de juegos para los niños con este tipo de trastornos, daremos información de cómo se pueden tratar a estos niños y también explicaremos como se puede disminuir este trastorno.
-
-
-# OBJETIVO GENERAL:
-Crear una página web donde las personas y los niños con autismo se puedan entretener y sobre todo puedan conocer y comprender el tema de los niños autistas
-
-
-# GUÍA PARA ELABORAR EL PRODUCTO PARA CUADRANTE 1
+# VALIDACIÓN DE LOS USUARIOS
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/USUARIOS.jpg?raw=true)
 
 
