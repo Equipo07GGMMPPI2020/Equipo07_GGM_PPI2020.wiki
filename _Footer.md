@@ -12,6 +12,7 @@ NIÑOS CON AUTISMO, tienen como visión aspirar ser reconocida como una platafor
 
 # ESPECIFICACION DE LA VISION
 
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/CUADRO-DE-VISI%C3%93N.jpg?raw=true)
 
 # ALCANCE:
 Está página web servirá para que las personas conozcan y entiendan más sobre los niños con autismo.
