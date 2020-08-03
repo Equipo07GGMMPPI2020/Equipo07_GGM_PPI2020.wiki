@@ -46,12 +46,3 @@ NIÑOS CON AUTISMO, tienen como visión aspirar ser reconocida como una platafor
 # VALIDACIÓN DE LOS USUARIOS
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/USUARIOS.jpg?raw=true)
 
-
-# PROTOTIPO DE BAJA FIDELIDAD 
-
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo%20uno%20a%20uno.jpg?raw=true)
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo-uno-a-dos.jpg?raw=true)
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo%20uno%20a%20tres.jpg?raw=true)
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo%20uno%20a%20cuatro.jpg?raw=true)
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo%20uno%20a%20cinco.jpg?raw=true)
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo%20uno%20a%20seis.jpg?raw=true)
