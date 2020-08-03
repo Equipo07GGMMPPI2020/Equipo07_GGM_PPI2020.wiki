@@ -1,3 +1,13 @@
+
+# PROTOTIPO DE BAJA FIDELIDAD 
+
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo%20uno%20a%20uno.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo-uno-a-dos.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo%20uno%20a%20tres.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo%20uno%20a%20cuatro.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo%20uno%20a%20cinco.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo%20uno%20a%20seis.jpg?raw=true)
+
 # HISTORIAS DE USUARIOS
 
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/HISTORIA-DE-USUARIOS.jpg?raw=true)
