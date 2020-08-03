@@ -49,6 +49,8 @@ Crear una página web donde las personas y los niños con autismo se puedan entr
 
 # PROTOTIPO DE BAJA FIDELIDAD 
 
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/prototipo%20uno%20a%20uno.jpg?raw=true)
+
 
 
 # HISTORIAS DE USUARIOS
