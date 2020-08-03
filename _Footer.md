@@ -42,6 +42,20 @@ Crear una página web donde las personas y los niños con autismo se puedan entr
 
 
 
+# HISTORIAS DE USUARIOS
+
+
+
+# MAPA DE HISTORIA DE USUARIOS
+
+
+
+# PROTORIPO DE ALTA FIDELIDAD
+
+<P>El prototipo de alta fidelidad esta en proceso en este momento </P>
+
+
+
 
 
 
