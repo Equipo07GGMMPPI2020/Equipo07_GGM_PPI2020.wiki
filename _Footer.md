@@ -67,6 +67,8 @@ Crear una página web donde las personas y los niños con autismo se puedan entr
 
 # MAPA DE HISTORIA DE USUARIOS
 
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/mapad%20e%20historias%20de%20usuario.jpg?raw=true)
+
 
 
 # PROTORIPO DE ALTA FIDELIDAD
