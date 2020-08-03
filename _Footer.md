@@ -1,4 +1,4 @@
-# Niños con autismo                                                     
+                                                   
 # Diagrama de espina de pescado
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Pescado.jpg?raw=true)
 
