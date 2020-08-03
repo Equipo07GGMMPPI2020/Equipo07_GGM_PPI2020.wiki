@@ -5,6 +5,14 @@
 # Descripción de la situación problema:
 En las últimas décadas el diagnóstico de niños con trastorno del espectro autista ha crecido. Solo en España, las cifras del Ministerio de Sanidad indican que 1 de cada 150 niños padecen este trastorno, y su incidencia va en aumento. Básicamente, se trata de un conjunto de alteraciones que dañan la capacidad para comunicarse del niño, a la vez que reducen su esfera de intereses y actividades y afectan su desarrollo cognitivo y emocional.
 
+# VISION
+<p>VISION
+NIÑOS CON AUTISMO, tienen como visión aspirar ser reconocida como una plataforma de referencia en el apoyo a las personas con autismo y sus familias, por su trabajo integrador y su compromiso por un proyecto común orientado a la mejora de la calidad de vida de las personas con esta discapacidad 
+</p>
+
+# ESPECIFICACION DE LA VISION
+
+
 # ALCANCE:
 Está página web servirá para que las personas conozcan y entiendan más sobre los niños con autismo.
 
