@@ -13,12 +13,14 @@
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/HISTORIA%20DE%20USUARIOS%20(1).jpg?raw=true)
 
 # MAPA DE HISTORIA DE USUARIOS
-
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/mapa%20de%20usuarios.jpg?raw=true)
 
+# CUADRO DE OBJETOS CON METODOLOGIA OOUX
+
+
+# FLUJO DE TAREAS
 
 
 # PROTOTIPO DE ALTA FIDELIDAD
-
 <P>El prototipo de alta fidelidad esta en proceso en este momento </P>
 
