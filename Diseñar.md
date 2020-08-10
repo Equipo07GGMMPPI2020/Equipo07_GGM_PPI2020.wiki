@@ -16,6 +16,7 @@
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/mapa%20de%20usuarios.jpg?raw=true)
 
 # CUADRO DE OBJETOS CON METODOLOGIA OOUX
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/ooux.jpg?raw=true)
 
 
 # FLUJO DE TAREAS
