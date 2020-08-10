@@ -10,7 +10,7 @@
 
 # HISTORIAS DE USUARIOS
 
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/HISTORIA-DE-USUARIOS.jpg?raw=true)
+
 
 
 
