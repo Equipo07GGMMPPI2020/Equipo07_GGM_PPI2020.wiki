@@ -20,8 +20,7 @@
 
 
 # FLUJO DE TAREAS
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Flujo.jpg?raw=true)
-
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/image.png?raw=true)
 
 
 # PROTOTIPO DE ALTA FIDELIDAD
