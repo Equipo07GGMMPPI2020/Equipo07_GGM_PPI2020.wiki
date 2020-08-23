@@ -24,5 +24,5 @@
 
 
 # PROTOTIPO DE ALTA FIDELIDAD
-<P>https://marvelapp.com/prototype/5ch0jbe/screen/72183185</P>
+https://marvelapp.com/prototype/5ch0jbe/screen/72183185
 
