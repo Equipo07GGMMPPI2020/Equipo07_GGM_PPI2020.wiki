@@ -24,5 +24,5 @@
 
 
 # PROTOTIPO DE ALTA FIDELIDAD
-<P>El prototipo de alta fidelidad esta en proceso en este momento </P>
+<P>https://marvelapp.com/prototype/5ch0jbe/screen/72183185</P>
 
