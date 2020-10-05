@@ -16,22 +16,22 @@ Crear una página web donde las personas y los niños con autismo se puedan entr
 
 
 # IDENTIFICACIÓN DE LOS INTERESADOS
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/identificacion.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/identificacion.jpg?raw=true)
 
 
 # TABLA 1:
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Tabla-1.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/Tabla-1.jpg?raw=true)
 
 # TABLA 2:
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Tabla-2.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/Tabla-2.jpg?raw=true)
 
 
 # TABLA 3:
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Tabla-3.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/Tabla-3.jpg?raw=true)
 
 
 # TABLA 4:
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Tabla-4.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/Tabla-4.jpg?raw=true)
 
 # VISION
 <p>VISION
@@ -40,9 +40,9 @@ NIÑOS CON AUTISMO, tienen como visión aspirar ser reconocida como una platafor
 
 # ESPECIFICACION DE LA VISION
 
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/CUADRO-DE-VISI%C3%93N.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/CUADRO-DE-VISI%C3%93N.jpg?raw=true)
 
 
 # VALIDACIÓN DE LOS USUARIOS
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/USUARIOS.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/USUARIOS.jpg?raw=true)
 
