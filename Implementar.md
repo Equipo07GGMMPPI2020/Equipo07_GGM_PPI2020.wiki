@@ -6,6 +6,7 @@ https://www.youtube.com/watch?v=RrWVaOwDNF4&feature=youtu.be
 
 # Definir los servicios del Backend que se deben implementar de acuerdo con las reglas de negocio (Objeto JSON )
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/servicios.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/servicio2.jpg?raw=true)
 
 # Diseño del modelo lógico de datos
 
