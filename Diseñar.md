@@ -28,3 +28,4 @@ https://marvelapp.com/prototype/5ch0jbe/screen/72097691
 
 # VALIDACIÓN DE LOS USUARIOS
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/USUARIOS2_0001.jpg?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/USUARIOS2_0002.jpg?raw=true)
