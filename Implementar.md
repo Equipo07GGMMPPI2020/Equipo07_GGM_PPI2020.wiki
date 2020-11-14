@@ -10,7 +10,7 @@ https://www.youtube.com/watch?v=RrWVaOwDNF4&feature=youtu.be
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/servicios.jpg?raw=true)
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/servicio2.jpg?raw=true)
 ![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/servicios4.docx.png?raw=true)
-![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/servicios4.docx.png?raw=true)
+![](https://github.com/Equipo07GGMMPPI2020/Equipo07_GGM_PPI2020/blob/master/Img_ppi/servicios3.jpg?raw=true)
 
 
 
